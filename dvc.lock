@@ -1,0 +1,75 @@
+schema: '2.0'
+stages:
+  prepare:
+    cmd: C:/Users/admin/Desktop/test/.venv/Scripts/python.exe 
+      src/prepare_data.py
+    deps:
+    - path: data/raw_data.csv
+      hash: md5
+      md5: e821fe32b4729766ccb7e2788123797d
+      size: 98430
+    - path: src/prepare_data.py
+      hash: md5
+      md5: 30a6a2655ebe628f04fca04d85b5c089
+      size: 1796
+    outs:
+    - path: data/X_test.csv
+      hash: md5
+      md5: abba71fa2fe668fd0133091f8df8c0ab
+      size: 15988
+    - path: data/X_train.csv
+      hash: md5
+      md5: 2fe5e0b1f175549dd17aca660331ae5a
+      size: 63673
+    - path: data/data_stats.json
+      hash: md5
+      md5: 8748ccdb59fa4b4a8742bb83c9e554aa
+      size: 215
+    - path: data/y_test.csv
+      hash: md5
+      md5: 378283f28fd65ec41fd5e9e980758d63
+      size: 4005
+    - path: data/y_train.csv
+      hash: md5
+      md5: 6285f8aa2d4d9fa65d758faf96e12097
+      size: 15985
+  train:
+    cmd: C:/Users/admin/Desktop/test/.venv/Scripts/python.exe src/train_model.py
+    deps:
+    - path: data/X_test.csv
+      hash: md5
+      md5: abba71fa2fe668fd0133091f8df8c0ab
+      size: 15988
+    - path: data/X_train.csv
+      hash: md5
+      md5: 2fe5e0b1f175549dd17aca660331ae5a
+      size: 63673
+    - path: data/y_test.csv
+      hash: md5
+      md5: 378283f28fd65ec41fd5e9e980758d63
+      size: 4005
+    - path: data/y_train.csv
+      hash: md5
+      md5: 6285f8aa2d4d9fa65d758faf96e12097
+      size: 15985
+    - path: src/train_model.py
+      hash: md5
+      md5: 3e6bde646a80daae4d5a2166a084cfa7
+      size: 2220
+    outs:
+    - path: models/linear_regression.pkl
+      hash: md5
+      md5: e17e0315e792625ece13a762b8ac01eb
+      size: 921
+    - path: models/random_forest.pkl
+      hash: md5
+      md5: 39d2bfe9eb80bf87f7ca979cfe333e60
+      size: 7299889
+    - path: results/metrics.json
+      hash: md5
+      md5: 2ed52e14353b3ff7550ebb7e2c732fbf
+      size: 190
+    - path: results/predictions.csv
+      hash: md5
+      md5: 69b007f4e50c418df158b9bab50f3e08
+      size: 11728
