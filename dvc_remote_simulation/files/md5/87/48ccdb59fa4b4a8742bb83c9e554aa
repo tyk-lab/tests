@@ -1,0 +1,12 @@
+{
+  "train_samples": 800,
+  "test_samples": 200,
+  "features": [
+    "feature1",
+    "feature2",
+    "feature3",
+    "feature4"
+  ],
+  "target_mean": 0.425085998583604,
+  "target_std": 2.428227798432935
+}

@@ -1,4 +1,4 @@
 [core]
-    remote = origin
-['remote "origin"']
-    url = https://github.com/tyk-lab/tests.git
+    remote = local_remote
+['remote "local_remote"']
+    url = c:\Users\admin\Desktop\test\dvc_remote_simulation
