@@ -1,0 +1,5 @@
+outs:
+- md5: 6f568f5328a7e5bdf6e5d85333283703
+  size: 727489
+  hash: md5
+  path: experiment_model.pkl
